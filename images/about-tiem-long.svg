@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 783" width="900" height="783">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#362B1E"/>
+      <stop offset="100%" stop-color="#1B1611"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="783" fill="url(#g)"/>
+  <circle cx="738" cy="172" r="172" fill="#B8892F" fill-opacity="0.18"/>
+  <circle cx="144" cy="626" r="219" fill="#A92B20" fill-opacity="0.16"/>
+  <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="#F2D08A" font-family="Georgia, serif" font-size="46" font-weight="700">VỀ NOVA GAMES</text>
+  <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" fill="#B9B1A3" font-family="sans-serif" font-size="25">900x783 About Visual</text>
+</svg>
