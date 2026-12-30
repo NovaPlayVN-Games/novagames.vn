@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 56" width="320" height="56">
+  <rect x="2" y="8" width="40" height="40" rx="8" fill="#A92B20"/>
+  <path d="M14 38V18l16 20V18" stroke="#F2D08A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="54" y="36" fill="#FFFFFF" font-family="Georgia, serif" font-weight="700" font-size="25" letter-spacing="1.5">NOVA</text>
+  <text x="142" y="36" fill="#F2D08A" font-family="Georgia, serif" font-weight="600" font-size="25" letter-spacing="1.5">GAMES</text>
+</svg>

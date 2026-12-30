@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3A231E"/>
+      <stop offset="100%" stop-color="#1C1411"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#g)"/>
+  <circle cx="393" cy="66" r="66" fill="#B8892F" fill-opacity="0.18"/>
+  <circle cx="76" cy="240" r="84" fill="#A92B20" fill-opacity="0.16"/>
+  <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="#F2D08A" font-family="Georgia, serif" font-size="18" font-weight="700">SỰ KIỆN ĐĂNG KÝ</text>
+  <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" fill="#B9B1A3" font-family="sans-serif" font-size="12">Nhận quà khai mở</text>
+</svg>
